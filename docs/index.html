@@ -7,15 +7,15 @@
 </style></head><body>
 <header><a class="who" href="https://github.com/adham-abdalla"><b>Adham Abdalla</b> / c-data-structures</a><a class="btn" href="https://github.com/adham-abdalla/c-data-structures">View source on GitHub</a></header>
 <main>
-<h1 dir="auto">c-data-structures</h1>
-<p dir="auto"><a href="https://github.com/adham-abdalla/c-data-structures/actions/workflows/ci.yml"><img src="https://github.com/adham-abdalla/c-data-structures/actions/workflows/ci.yml/badge.svg" alt="CI" style="max-width: 100%;"></a><br>
-<a target="_blank" rel="noopener noreferrer nofollow" href="https://camo.githubusercontent.com/070716d45825df1e94dbed88af06a7e4515cf2865a895ca8f585ca18639e4eb3/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f432d4331312d303035393943"><img src="https://camo.githubusercontent.com/070716d45825df1e94dbed88af06a7e4515cf2865a895ca8f585ca18639e4eb3/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f432d4331312d303035393943" alt="C11" style="max-width: 100%;"></a><br>
-<a target="_blank" rel="noopener noreferrer nofollow" href="https://camo.githubusercontent.com/1cc8952d34814a4a3a1f965f1feace341864a3441487d5e7fc70ad8857d46d55/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f6c696e65253230636f7665726167652d3130302532352d326537643466"><img src="https://camo.githubusercontent.com/1cc8952d34814a4a3a1f965f1feace341864a3441487d5e7fc70ad8857d46d55/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f6c696e65253230636f7665726167652d3130302532352d326537643466" alt="Coverage" style="max-width: 100%;"></a><br>
+<div class="markdown-heading"><h1 class="heading-element">c-data-structures</h1><a id="user-content-c-data-structures" class="anchor" aria-label="Permalink: c-data-structures" href="#c-data-structures"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<p><a href="https://github.com/adham-abdalla/c-data-structures/actions/workflows/ci.yml"><img src="https://github.com/adham-abdalla/c-data-structures/actions/workflows/ci.yml/badge.svg" alt="CI" style="max-width: 100%;"></a>
+<a target="_blank" rel="noopener noreferrer nofollow" href="https://camo.githubusercontent.com/070716d45825df1e94dbed88af06a7e4515cf2865a895ca8f585ca18639e4eb3/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f432d4331312d303035393943"><img src="https://camo.githubusercontent.com/070716d45825df1e94dbed88af06a7e4515cf2865a895ca8f585ca18639e4eb3/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f432d4331312d303035393943" alt="C11" style="max-width: 100%;"></a>
+<a target="_blank" rel="noopener noreferrer nofollow" href="https://camo.githubusercontent.com/1cc8952d34814a4a3a1f965f1feace341864a3441487d5e7fc70ad8857d46d55/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f6c696e65253230636f7665726167652d3130302532352d326537643466"><img src="https://camo.githubusercontent.com/1cc8952d34814a4a3a1f965f1feace341864a3441487d5e7fc70ad8857d46d55/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f6c696e65253230636f7665726167652d3130302532352d326537643466" alt="Coverage" style="max-width: 100%;"></a>
 <a target="_blank" rel="noopener noreferrer nofollow" href="https://camo.githubusercontent.com/ff977803a9ae614131ed06d5bbddb856d754a47fcae7ca1bd3218ecae05ae944/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f4c696e757825323025374325323057696e646f77732d7465737465642d353535"><img src="https://camo.githubusercontent.com/ff977803a9ae614131ed06d5bbddb856d754a47fcae7ca1bd3218ecae05ae944/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f4c696e757825323025374325323057696e646f77732d7465737465642d353535" alt="Platforms" style="max-width: 100%;"></a></p>
-<p dir="auto">Five core data structures in C11, written the way production C has to be: no crash on allocation failure, invariant checks for every structure, and a test suite that is itself tested.</p>
-<p dir="auto"><a target="_blank" rel="noopener noreferrer" href="img/demo.webp"><img src="img/demo.webp" alt="Terminal output: tests, top-talkers example and lookup benchmark" style="max-width: 100%;"></a><br>
+<p>Five core data structures in C11, written the way production C has to be: no crash on allocation failure, invariant checks for every structure, and a test suite that is itself tested.</p>
+<p><a target="_blank" rel="noopener noreferrer" href="img/demo.webp"><img src="img/demo.webp" alt="Terminal output: tests, top-talkers example and lookup benchmark" style="max-width: 100%;"></a>
 <sub>Real output on Linux x86-64: unit and model-based tests, the top-talkers example, and hash map vs linear search lookup times (ns).</sub></p>
-<markdown-accessiblity-table><table role="table">
+<table>
 <thead>
 <tr>
 <th>Structure</th>
@@ -25,35 +25,35 @@
 </thead>
 <tbody>
 <tr>
-<td><code class="notranslate">vec</code></td>
+<td><code>vec</code></td>
 <td>growable array</td>
 <td>push amortized O(1)</td>
 </tr>
 <tr>
-<td><code class="notranslate">ring</code></td>
+<td><code>ring</code></td>
 <td>fixed-size FIFO (power-of-two, free-running counters, drop-newest when full, drop counter)</td>
 <td>O(1)</td>
 </tr>
 <tr>
-<td><code class="notranslate">heap</code></td>
+<td><code>heap</code></td>
 <td>binary min-heap with a compare function</td>
 <td>O(log n)</td>
 </tr>
 <tr>
-<td><code class="notranslate">map</code></td>
+<td><code>map</code></td>
 <td>string → int64 hash map, <strong>Robin Hood</strong> open addressing, backward-shift delete (no tombstones)</td>
 <td>O(1) average</td>
 </tr>
 <tr>
-<td><code class="notranslate">lru</code></td>
+<td><code>lru</code></td>
 <td>least-recently-used cache: map + intrusive doubly linked list</td>
 <td>O(1) average</td>
 </tr>
 </tbody>
-</table></markdown-accessiblity-table>
-<p dir="auto">Full complexity table with measured numbers: <a href="https://github.com/adham-abdalla/c-data-structures/blob/main/docs/COMPLEXITY.md">docs/COMPLEXITY.md</a>.</p>
-<h2 dir="auto">How it is tested</h2>
-<markdown-accessiblity-table><table role="table">
+</table>
+<p>Full complexity table with measured numbers: <a href="https://github.com/adham-abdalla/c-data-structures/blob/main/docs/COMPLEXITY.md">docs/COMPLEXITY.md</a>.</p>
+<div class="markdown-heading"><h2 class="heading-element">How it is tested</h2><a id="user-content-how-it-is-tested" class="anchor" aria-label="Permalink: How it is tested" href="#how-it-is-tested"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<table>
 <thead>
 <tr>
 <th>Technique</th>
@@ -63,14 +63,16 @@
 <tbody>
 <tr>
 <td>Unit tests</td>
-<td>edges: empty structures, full ring, overwrite, empty-string key, 10,000-key rehash, failed huge allocation leaves the vector intact, ring counters crossing <code class="notranslate">SIZE_MAX</code></td>
+<td>edges: empty structures, full ring, overwrite, empty-string key, 10,000-key rehash, failed huge allocation leaves the vector intact, ring counters crossing <code>SIZE_MAX</code>
+</td>
 </tr>
 <tr>
 <td><strong>Model-based random testing</strong></td>
-<td>each structure runs 50k–300k random operations side by side with a deliberately simple reference model (array queue, linear-scan map, timestamp LRU) and must agree at every step; invariant checks (<code class="notranslate">*_check()</code>) run along the way</td>
+<td>each structure runs 50k–300k random operations side by side with a deliberately simple reference model (array queue, linear-scan map, timestamp LRU) and must agree at every step; invariant checks (<code>*_check()</code>) run along the way</td>
 </tr>
 <tr>
-<td><strong>Mutation check</strong> (<code class="notranslate">tests/mutants.sh</code>)</td>
+<td>
+<strong>Mutation check</strong> (<code>tests/mutants.sh</code>)</td>
 <td>plants 8 realistic bugs one at a time (forgotten probe-distance fix, heap picks wrong child, LRU doesn't refresh on get, ring accepts a push when full, ...). CI fails if any mutant survives. It found one gap during development: nothing checked the load-factor limit, so a test was added</td>
 </tr>
 <tr>
@@ -83,37 +85,43 @@
 </tr>
 <tr>
 <td>Coverage</td>
-<td>100% line coverage of <code class="notranslate">src/</code> (gcov), printed in every CI run</td>
+<td>100% line coverage of <code>src/</code> (gcov), printed in every CI run</td>
 </tr>
 <tr>
 <td>Windows</td>
-<td>builds and runs the suite with MinGW gcc on <code class="notranslate">windows-latest</code></td>
+<td>builds and runs the suite with MinGW gcc on <code>windows-latest</code>
+</td>
 </tr>
 </tbody>
-</table></markdown-accessiblity-table>
-<h2 dir="auto">Example: top talkers</h2>
-<p dir="auto"><code class="notranslate">examples/top_talkers.c</code> reads <code class="notranslate">radio_id,bytes</code> lines and prints the K radios that sent the most, using <code class="notranslate">map</code> to aggregate and a size-K <code class="notranslate">heap</code> to keep the leaders (O(n log K)). Malformed lines are counted, not fatal.</p>
-<pre class="notranslate"><code class="notranslate">$ ./build/top_talkers 3 &lt; tests/traffic.csv
+</table>
+<div class="markdown-heading"><h2 class="heading-element">Example: top talkers</h2><a id="user-content-example-top-talkers" class="anchor" aria-label="Permalink: Example: top talkers" href="#example-top-talkers"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<p><code>examples/top_talkers.c</code> reads <code>radio_id,bytes</code> lines and prints the K radios that sent the most, using <code>map</code> to aggregate and a size-K <code>heap</code> to keep the leaders (O(n log K)). Malformed lines are counted, not fatal.</p>
+<pre><code>$ ./build/top_talkers 3 &lt; tests/traffic.csv
 6 lines, 4 radios, 3 malformed
  1. r3           500 bytes
  2. r2           140 bytes
  3. r5           140 bytes
 </code></pre>
-<h2 dir="auto">Build</h2>
-<div class="highlight highlight-source-shell" dir="auto"><pre class="notranslate">make <span class="pl-c1">test</span>        <span class="pl-c"><span class="pl-c">#</span> unit + model-based tests and the example, add SANITIZE="-fsanitize=address,undefined"</span>
+<div class="markdown-heading"><h2 class="heading-element">Build</h2><a id="user-content-build" class="anchor" aria-label="Permalink: Build" href="#build"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<div class="highlight highlight-source-shell"><pre>make <span class="pl-c1">test</span>        <span class="pl-c"><span class="pl-c">#</span> unit + model-based tests and the example, add SANITIZE="-fsanitize=address,undefined"</span>
 make mutants     <span class="pl-c"><span class="pl-c">#</span> mutation check</span>
 make coverage    <span class="pl-c"><span class="pl-c">#</span> gcov line coverage</span>
 make fuzz        <span class="pl-c"><span class="pl-c">#</span> libFuzzer (clang), 60 s</span>
 make bench       <span class="pl-c"><span class="pl-c">#</span> numbers in docs/COMPLEXITY.md</span></pre></div>
-<h2 dir="auto">Design notes</h2>
-<ul dir="auto">
-<li><strong>Errors are returned, never aborted on.</strong> <code class="notranslate">vec_reserve</code> checks <code class="notranslate">cap * elem</code> for overflow and leaves the old buffer valid when <code class="notranslate">realloc</code> fails; <code class="notranslate">map</code> is unchanged if growing fails.</li>
-<li><strong>Robin Hood + backward shift.</strong> On insert, an element that is further from its home slot takes the slot from one that is closer, which keeps the longest probe short (30 at 85% load with a million keys). On delete, following elements shift back one slot, so there are no tombstones to slow later lookups.</li>
-<li><strong>The ring drops the newest record when full</strong> and counts it. For a diagnostic log on a device, the records leading up to a problem are the ones worth keeping.</li>
-<li><strong>Invariant functions</strong> (<code class="notranslate">map_check</code>: every key is at <code class="notranslate">home + dist</code>, no gaps in a probe run, load ≤ 85%; <code class="notranslate">heap_check</code>; <code class="notranslate">lru_check</code>: list and index agree) make the random tests catch logic errors, not just crashes.</li>
+<div class="markdown-heading"><h2 class="heading-element">Design notes</h2><a id="user-content-design-notes" class="anchor" aria-label="Permalink: Design notes" href="#design-notes"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<ul>
+<li>
+<strong>Errors are returned, never aborted on.</strong> <code>vec_reserve</code> checks <code>cap * elem</code> for overflow and leaves the old buffer valid when <code>realloc</code> fails; <code>map</code> is unchanged if growing fails.</li>
+<li>
+<strong>Robin Hood + backward shift.</strong> On insert, an element that is further from its home slot takes the slot from one that is closer, which keeps the longest probe short (30 at 85% load with a million keys). On delete, following elements shift back one slot, so there are no tombstones to slow later lookups.</li>
+<li>
+<strong>The ring drops the newest record when full</strong> and counts it. For a diagnostic log on a device, the records leading up to a problem are the ones worth keeping.</li>
+<li>
+<strong>Invariant functions</strong> (<code>map_check</code>: every key is at <code>home + dist</code>, no gaps in a probe run, load ≤ 85%; <code>heap_check</code>; <code>lru_check</code>: list and index agree) make the random tests catch logic errors, not just crashes.</li>
 </ul>
-<h2 dir="auto">License</h2>
-<p dir="auto">MIT</p>
+<div class="markdown-heading"><h2 class="heading-element">License</h2><a id="user-content-license" class="anchor" aria-label="Permalink: License" href="#license"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<p>MIT</p>
+
 </main>
 <footer>Built by Adham Abdalla · <a href="https://github.com/adham-abdalla">GitHub</a> · <a href="https://www.linkedin.com/in/adham-abdalla-4417aa338">LinkedIn</a></footer>
 </body></html>
