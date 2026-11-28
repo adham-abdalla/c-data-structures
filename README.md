@@ -7,6 +7,9 @@
 
 Five core data structures in C11, written the way production C has to be: no crash on allocation failure, invariant checks for every structure, and a test suite that is itself tested.
 
+![Terminal output: tests, top-talkers example and lookup benchmark](docs/img/demo.webp)
+<sub>Real output on Linux x86-64: unit and model-based tests, the top-talkers example, and hash map vs linear search lookup times (ns).</sub>
+
 | Structure | What it is | Big-O |
 |---|---|---|
 | `vec` | growable array | push amortized O(1) |
